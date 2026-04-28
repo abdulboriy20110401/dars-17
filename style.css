@@ -1,0 +1,78 @@
+@import url('https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400..700;1,400..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    list-style: none;
+}
+
+.container {
+    max-width: 90%;
+    margin: 0 auto;
+}
+
+nav {
+    background-color: black;
+    color: white;
+
+
+}
+
+.hello {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15 0;
+}
+
+ul {
+    display: flex;
+    gap: 30px;
+
+}
+
+h1 {
+    font-size: 90px;
+    width: 779px;
+    margin: 114px auto;
+    align-items: center;
+    text-align: center;
+
+}
+
+.olma {
+    margin: 10px auto;
+}
+
+.cards {
+    width: 1240px;
+    background-color: rgb(255, 255, 255);
+   display: flex;
+   gap: 30px;
+   margin: 0 auto;
+   flex-wrap: wrap;
+   margin-bottom: 102px;
+}
+
+.card {
+    width: 393px;
+    background-color: rgb(255, 255, 255);
+  text-align: center;
+}
+
+.zarra {
+    width: 390px;
+    border-radius: 20px;
+    height: 230px;
+}
+
+.parag1{
+font-size: 28px;
+margin: 15px auto;
+text-align: center;
+}
+
+.parag2{
+    color: rgba(109, 109, 109, 0.736);
+}
